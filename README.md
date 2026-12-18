@@ -9,7 +9,7 @@ Buduję projekty na styku sieci, AI i automatyzacji.
 
 - 🎯 Magisterka z informatyki – kalkulator balistyczny do obliczeń moździerzowych
 - 🌐 Doświadczenie w administracji sieciami (Cisco, Active Directory)
-- 🤖 Pasjonat AI – buduję narzędzia z Claude Code i Gemini CLI
+- 🤖 Pasjonat AI – buduję narzędzia z Claude Code i ChatGPT
 - 💻 Freelancer – tworzę strony internetowe na zamówienie
 - ⚽ Sport i militaria w wolnym czasie
 
