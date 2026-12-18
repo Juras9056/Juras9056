@@ -1,6 +1,6 @@
 # 👋 Cześć, jestem Daniel
 
-**Magister informatyki · Sieciowiec · Web dev · AI enthusiast**
+**Magister informatyki · Sieciowiec · Web dev · AI enthusiast**  
 Buduję projekty na styku sieci, AI i automatyzacji – od stron dla klientów po własny homelab.
 
 ---
